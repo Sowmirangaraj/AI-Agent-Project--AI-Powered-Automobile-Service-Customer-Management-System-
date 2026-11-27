@@ -1,0 +1,24 @@
+[
+    {
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "insurance_provider": "ABC Insurance",
+        "policy_number": "POL10001",
+        "policy_type": "Comprehensive",
+        "start_date": "2026-01-01",
+        "expiry_date": "2026-12-31",
+        "premium_amount": 12000,
+        "status": "ACTIVE"
+    },
+    {
+        "registration_no": "TN37CD5678",
+        "vehicle_model": "Baleno",
+        "insurance_provider": "XYZ Insurance",
+        "policy_number": "POL10002",
+        "policy_type": "Third Party",
+        "start_date": "2025-06-01",
+        "expiry_date": "2026-05-31",
+        "premium_amount": 8500,
+        "status": "EXPIRED"
+    }
+]

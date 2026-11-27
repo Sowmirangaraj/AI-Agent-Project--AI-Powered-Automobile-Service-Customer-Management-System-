@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}AI Assistant | AutoCare AI{% endblock %}
+{% block heading %}AI Customer Service Assistant{% endblock %}
+{% block content %}
+<div class="card">
+    <h2>Ask Your Vehicle Service Question</h2>
+    <p class="muted">Ask about appointments, complaints, service history, follow-ups, insurance, warranty, spare parts and pickup requests.</p>
+    <div id="chat-history">
+        {% for item in history %}
+            {% if item.role == "user" %}
+                <div class="chat-message user-message"><strong>You</strong><p>{{ item.message }}</p></div>
+            {% else %}
+                <div class="chat-message assistant-message"><strong>AI Assistant</strong><p>{{ item.message }}</p></div>
+            {% endif %}
+        {% else %}
+            <p class="muted">Welcome! How can I help you today?</p>
+        {% endfor %}
+    </div>
+    <form method="POST" action="{{ url_for('assistant') }}" class="chat-form">
+        <input type="text" name="message" placeholder="Type your message here..." required>
+        <button type="submit">Send</button>
+    </form>
+    <br>
+    <form method="POST" action="{{ url_for('clear_assistant') }}" onsubmit="return confirm('Clear this conversation?');">
+        <button type="submit" class="btn-secondary">Clear Conversation</button>
+    </form>
+</div>
+{% endblock %}

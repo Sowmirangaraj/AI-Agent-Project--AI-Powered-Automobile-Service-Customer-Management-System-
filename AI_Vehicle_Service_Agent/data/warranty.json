@@ -1,0 +1,27 @@
+[
+    {
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "warranty_type": "Standard Manufacturer Warranty",
+        "start_date": "2024-11-10",
+        "expiry_date": "2027-11-09",
+        "coverage": [
+            "Engine",
+            "Transmission",
+            "Manufacturing Defects"
+        ],
+        "status": "ACTIVE"
+    },
+    {
+        "registration_no": "TN37CD5678",
+        "vehicle_model": "Baleno",
+        "warranty_type": "Standard Manufacturer Warranty",
+        "start_date": "2023-10-20",
+        "expiry_date": "2026-10-19",
+        "coverage": [
+            "Engine",
+            "Transmission"
+        ],
+        "status": "EXPIRED"
+    }
+]

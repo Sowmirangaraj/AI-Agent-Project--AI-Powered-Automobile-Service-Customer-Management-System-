@@ -1,0 +1,42 @@
+[
+    {
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "service_records": [
+            {
+                "service_date": "2026-11-10",
+                "service_type": "General Service",
+                "amount": 5500,
+                "replaced_parts": [
+                    "Oil Filter"
+                ],
+                "service_centre": "Coimbatore Service Centre"
+            },
+            {
+                "service_date": "2026-05-15",
+                "service_type": "AC Service",
+                "amount": 2500,
+                "replaced_parts": [
+                    "AC Filter"
+                ],
+                "service_centre": "Coimbatore Service Centre"
+            }
+        ]
+    },
+    {
+        "registration_no": "TN37CD5678",
+        "vehicle_model": "Baleno",
+        "service_records": [
+            {
+                "service_date": "2026-10-20",
+                "service_type": "Oil Change",
+                "amount": 3200,
+                "replaced_parts": [
+                    "Engine Oil",
+                    "Oil Filter"
+                ],
+                "service_centre": "Coimbatore Service Centre"
+            }
+        ]
+    }
+]

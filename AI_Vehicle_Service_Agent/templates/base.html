@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}AutoCare AI{% endblock %}</title>
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{font-family:Arial,sans-serif;background:#f3f6fb;color:#263445}
+        .sidebar{width:240px;min-height:100vh;background:#142b4a;color:white;position:fixed;left:0;top:0;padding:25px 15px}
+        .brand{font-size:23px;font-weight:bold;margin:0 10px 35px}
+        .sidebar a{display:block;color:#dce7f5;text-decoration:none;padding:13px 15px;margin-bottom:7px;border-radius:7px}
+        .sidebar a:hover{background:#25466e;color:white}
+        .main{margin-left:240px;padding:30px}
+        .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:15px}
+        h1{font-size:27px;color:#142b4a} h2{font-size:20px;margin-bottom:15px;color:#142b4a}
+        .card{background:white;padding:22px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.05);margin-bottom:22px}
+        .stats{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr));gap:18px;margin-bottom:25px}
+        .stat-number{font-size:30px;font-weight:bold;color:#1674c5;margin-top:12px}
+        table{width:100%;border-collapse:collapse;background:white}
+        th,td{padding:13px;text-align:left;border-bottom:1px solid #e8edf3}
+        th{background:#edf3fa;color:#142b4a}
+        .table-wrap{overflow-x:auto}
+        input,select,textarea{width:100%;padding:12px;border:1px solid #ccd5e0;border-radius:7px;margin-top:7px;margin-bottom:16px;font-size:14px}
+        textarea{min-height:90px;resize:vertical} label{font-weight:bold;font-size:14px}
+        button,.btn{background:#1674c5;color:white;border:0;padding:11px 17px;border-radius:7px;cursor:pointer;text-decoration:none;display:inline-block;font-size:14px}
+        button:hover,.btn:hover{background:#105b9c}.btn-secondary{background:#60758c}
+        .alert{padding:13px;border-radius:7px;margin-bottom:18px}
+        .alert-success{background:#d9f5e4;color:#176536}.alert-danger{background:#ffe1e1;color:#9c2525}.alert-warning{background:#fff1cd;color:#795b0b}
+        .chat-message{padding:13px 16px;border-radius:10px;margin:12px 0;max-width:85%;white-space:pre-wrap}
+        .user-message{background:#dcecff;margin-left:auto}.assistant-message{background:#edf0f4;margin-right:auto}
+        .chat-form{display:flex;gap:10px;align-items:flex-start}.chat-form input{flex:1}
+        .chat-form button{margin-top:7px}.muted{color:#718096}
+        @media(max-width:900px){.sidebar{width:190px}.main{margin-left:190px;padding:20px}.stats{grid-template-columns:repeat(2,1fr)}}
+        @media(max-width:600px){.sidebar{position:static;width:100%;min-height:auto}.sidebar a{display:inline-block;padding:9px}.main{margin-left:0;padding:15px}.stats{grid-template-columns:1fr}.chat-form{display:block}}
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">AutoCare AI</div>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        <a href="{{ url_for('assistant') }}">AI Assistant</a>
+        <a href="{{ url_for('appointments') }}">Appointments</a>
+        <a href="{{ url_for('book') }}">Book Appointment</a>
+        <a href="{{ url_for('service_status') }}">Service Status</a>
+        <a href="{{ url_for('followups') }}">Follow-ups</a>
+        <a href="{{ url_for('pickup') }}">Pickup &amp; Drop</a>
+    </aside>
+    <main class="main">
+        <div class="topbar">
+            <h1>{% block heading %}AutoCare AI{% endblock %}</h1>
+            <span class="muted">Customer Service Management</span>
+        </div>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

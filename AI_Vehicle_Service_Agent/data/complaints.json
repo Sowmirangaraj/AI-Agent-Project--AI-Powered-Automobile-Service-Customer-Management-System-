@@ -1,0 +1,272 @@
+[
+    {
+        "complaint_id": "CMP-4E91EF73",
+        "customer_name": "Ravi",
+        "registration_no": "TN38AB1234",
+        "complaint_details": "Engine making unusual noise.",
+        "status": "CLOSED",
+        "created_at": "2026-11-17T18:28:15",
+        "service_centre_solution": "Engine noise inspected. Loose engine mounting was corrected.",
+        "resolved_at": "2026-11-17T19:59:34",
+        "rating": 5,
+        "feedback": {
+            "rating": 5,
+            "submitted_at": "2026-11-17T20:01:55"
+        },
+        "closed_at": "2026-11-17T20:01:55"
+    },
+    {
+        "complaint_id": "CMP-EE84D309",
+        "customer_name": "Ravi",
+        "registration_no": "TN38AB1234",
+        "complaint_details": "Engine noise has increased.",
+        "status": "OPEN",
+        "created_at": "2026-11-17T18:52:01",
+        "updated_at": "2026-11-17T19:00:54"
+    },
+    {
+        "complaint_id": "CMP-277DF445",
+        "customer_name": "Kumar",
+        "registration_no": "TN38CD5678",
+        "complaint_details": "AC is not cooling.",
+        "status": "OPEN",
+        "created_at": "2026-11-17T18:52:01"
+    },
+    {
+        "complaint_id": "CMP-EB15FB8A",
+        "customer_name": "Suresh",
+        "registration_no": "TN38EF9012",
+        "complaint_details": "Brake noise during driving.",
+        "status": "OPEN",
+        "created_at": "2026-11-17T18:52:01"
+    },
+    {
+        "complaint_id": "CMP-C26E030A",
+        "customer_name": "Kumar",
+        "registration_no": "TN38CD5678",
+        "complaint_details": "AC is not cooling.",
+        "status": "OPEN",
+        "created_at": "2026-11-17T19:22:53"
+    },
+    {
+        "complaint_id": "CMP-1C477140",
+        "customer_name": "Ravi",
+        "registration_no": "TN38AB1234",
+        "complaint_details": "Engine noise has increased.",
+        "status": "OPEN",
+        "created_at": "2026-11-17T19:22:53",
+        "updated_at": "2026-11-17T19:22:53"
+    },
+    {
+        "complaint_id": "CMP-D73E12EE",
+        "customer_name": "Suresh",
+        "registration_no": "TN38EF9012",
+        "complaint_details": "Brake noise.",
+        "status": "CANCELLED",
+        "created_at": "2026-11-17T19:22:53",
+        "cancelled_at": "2026-11-17T19:22:53"
+    },
+    {
+        "complaint_id": "CMP-5BA6A7A4",
+        "customer_name": null,
+        "registration_no": "TN38AB1234",
+        "complaint_details": "Engine noise has increased.",
+        "status": "OPEN",
+        "created_at": "2026-11-17T19:22:53"
+    },
+    {
+        "complaint_id": "CMP-5FCA13D9",
+        "customer_name": "Test Customer",
+        "registration_no": "TN38TEST1234",
+        "complaint_details": "Test complaint for rating validation",
+        "status": "CLOSED",
+        "created_at": "2026-11-17T20:37:29",
+        "service_centre_solution": "Test issue inspected and resolved.",
+        "resolved_at": "2026-11-17T20:37:29",
+        "rating": 5,
+        "feedback": {
+            "rating": 5,
+            "submitted_at": "2026-11-17T20:37:29"
+        },
+        "closed_at": "2026-11-17T20:37:29"
+    },
+    {
+        "complaint_id": "CMP-9D7DA4AC",
+        "customer_name": "Test Customer",
+        "registration_no": "TN38TEST5678",
+        "complaint_details": "AC cooling problem",
+        "status": "CLOSED",
+        "created_at": "2026-11-17T21:47:10",
+        "service_centre_solution": "AC filter cleaned and cooling checked.",
+        "resolved_at": "2026-11-17T21:47:10",
+        "rating": 5,
+        "feedback": {
+            "rating": 5,
+            "comments": null,
+            "submitted_at": "2026-11-17T21:47:10"
+        },
+        "closed_at": "2026-11-17T21:47:10"
+    },
+    {
+        "complaint_id": "CMP-50045723",
+        "customer_name": "Test Customer",
+        "registration_no": "TN38TEST5678",
+        "complaint_details": "AC cooling problem",
+        "status": "RESOLVED",
+        "created_at": "2026-11-17T21:56:05",
+        "service_centre_solution": "AC filter cleaned and cooling checked.",
+        "resolved_at": "2026-11-17T21:56:05"
+    },
+    {
+        "complaint_id": "CMP-004D9152",
+        "customer_name": "Test Customer",
+        "registration_no": "TN38TEST5678",
+        "complaint_details": "AC cooling problem",
+        "status": "CLOSED",
+        "created_at": "2026-11-17T22:06:30",
+        "service_centre_solution": "AC filter cleaned and cooling checked.",
+        "resolved_at": "2026-11-17T22:06:30",
+        "rating": 5,
+        "feedback": {
+            "rating": 5,
+            "comments": "Excellent service. AC is working properly.",
+            "submitted_at": "2026-11-17T22:06:30"
+        },
+        "closed_at": "2026-11-17T22:06:30"
+    },
+    {
+        "complaint_id": "CMP-C2FDA703",
+        "customer_name": "Lifecycle Test",
+        "registration_no": "TN38TEST5678",
+        "complaint_details": "Engine noise test",
+        "status": "OPEN",
+        "created_at": "2026-11-17T22:30:59"
+    },
+    {
+        "complaint_id": "CMP-958998C7",
+        "customer_name": "Lifecycle Test",
+        "registration_no": "TN38TEST5678",
+        "complaint_details": "Engine noise test",
+        "status": "CANCELLED",
+        "created_at": "2026-11-17T22:31:00",
+        "cancelled_at": "2026-11-17T22:31:00"
+    },
+    {
+        "complaint_id": "CMP-08D25615",
+        "customer_name": "Lifecycle Test",
+        "registration_no": "TN38TEST5678",
+        "complaint_details": "Engine noise test",
+        "status": "RESOLVED",
+        "created_at": "2026-11-17T22:31:00",
+        "service_centre_solution": "Engine noise checked",
+        "resolved_at": "2026-11-17T22:31:00"
+    },
+    {
+        "complaint_id": "CMP-522BAC23",
+        "customer_name": "Lifecycle Test",
+        "registration_no": "TN38TEST5678",
+        "complaint_details": "Engine noise test",
+        "status": "CLOSED",
+        "created_at": "2026-11-17T22:31:00",
+        "service_centre_solution": "Engine noise checked",
+        "resolved_at": "2026-11-17T22:31:00",
+        "rating": 5,
+        "feedback": {
+            "rating": 5,
+            "comments": "Excellent service",
+            "submitted_at": "2026-11-17T22:31:00"
+        },
+        "closed_at": "2026-11-17T22:31:00"
+    },
+    {
+        "complaint_id": "CMP-A9301B0A",
+        "customer_name": null,
+        "registration_no": "TN38AB1234",
+        "complaint_details": "AC is not cooling properly",
+        "status": "OPEN",
+        "created_at": "2026-11-17T22:58:08"
+    },
+    {
+        "complaint_id": "CMP-35C831A0",
+        "customer_name": null,
+        "registration_no": "TN38AB1234",
+        "complaint_details": "My AC is not cooling properly after servicing.",
+        "status": "OPEN",
+        "created_at": "2026-11-25T16:39:35"
+    },
+    {
+        "complaint_id": "CMP-96C53158",
+        "customer_name": "Arun",
+        "registration_no": "TN38AB1234",
+        "complaint_details": "Engine noise after servicing",
+        "status": "CLOSED",
+        "service_centre_solution": "Vehicle inspected and issue addressed.",
+        "created_at": "2026-11-26T17:11:19",
+        "updated_at": "2026-11-26T17:11:19",
+        "resolved_at": "2026-11-26T17:11:19",
+        "closed_at": "2026-11-26T17:11:19",
+        "cancelled_at": null,
+        "rating": 5,
+        "feedback": "Satisfied with the service."
+    },
+    {
+        "complaint_id": "CMP-2586CB07",
+        "customer_name": "arun",
+        "registration_no": "TN38CU4567",
+        "complaint_details": "my vehicle has an engine starting problem",
+        "status": "OPEN",
+        "service_centre_solution": null,
+        "created_at": "2026-11-27T11:54:10",
+        "updated_at": "2026-11-27T11:54:10",
+        "resolved_at": null,
+        "closed_at": null,
+        "cancelled_at": null,
+        "rating": null,
+        "feedback": null
+    },
+    {
+        "complaint_id": "CMP-8C31887E",
+        "customer_name": "arun",
+        "registration_no": "TN38CU4567",
+        "complaint_details": "My vehicle has an engine starting problem",
+        "status": "CLOSED",
+        "service_centre_solution": "Battery and starter system checked. The starting issue was resolved.",
+        "created_at": "2026-11-27T12:15:15",
+        "updated_at": "2026-11-27T12:23:27",
+        "resolved_at": "2026-11-27T12:22:00",
+        "closed_at": "2026-11-27T12:23:27",
+        "cancelled_at": null,
+        "rating": 4,
+        "feedback": "excellent service"
+    },
+    {
+        "complaint_id": "CMP-3B20304A",
+        "customer_name": "Arun",
+        "registration_no": "TN38CU4567",
+        "complaint_details": "My vehicle has an engine starting problem.",
+        "status": "OPEN",
+        "service_centre_solution": null,
+        "created_at": "2026-11-27T15:53:56",
+        "updated_at": "2026-11-27T15:53:56",
+        "resolved_at": null,
+        "closed_at": null,
+        "cancelled_at": null,
+        "rating": null,
+        "feedback": null
+    },
+    {
+        "complaint_id": "CMP-DCD4AD23",
+        "customer_name": "Arun",
+        "registration_no": "TN38CU4567",
+        "complaint_details": "My vehicle has an engine starting problem.",
+        "status": "CLOSED",
+        "service_centre_solution": "Battery terminals inspected and starting system checked.",
+        "created_at": "2026-11-27T16:12:56",
+        "updated_at": "2026-11-27T16:42:06",
+        "resolved_at": "2026-11-27T16:24:17",
+        "closed_at": "2026-11-27T16:42:06",
+        "cancelled_at": null,
+        "rating": 4,
+        "feedback": "Excellent Service"
+    }
+]

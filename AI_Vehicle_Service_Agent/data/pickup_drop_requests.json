@@ -1,0 +1,68 @@
+[
+    {
+        "request_id": "PDR-ED81C71D",
+        "request_type": "PICKUP",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "pickup_address": "Gandhipuram, Coimbatore",
+        "drop_address": null,
+        "preferred_date": "2026-11-20",
+        "preferred_time": "10:00 AM",
+        "status": "PENDING_CONFIRMATION"
+    },
+    {
+        "request_id": "PDR-7D84BE81",
+        "request_type": "DROP",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "pickup_address": null,
+        "drop_address": "Peelamedu, Coimbatore",
+        "preferred_date": "2026-11-21",
+        "preferred_time": "02:00 PM",
+        "status": "PENDING_CONFIRMATION"
+    },
+    {
+        "request_id": "PDR-FD0823B7",
+        "request_type": "PICKUP",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "pickup_address": "Gandhipuram, Coimbatore",
+        "drop_address": null,
+        "preferred_date": "2026-11-22",
+        "preferred_time": "10:00 AM",
+        "status": "PENDING_CONFIRMATION"
+    },
+    {
+        "request_id": "PDR-450D74A4",
+        "request_type": "DROP",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "pickup_address": null,
+        "drop_address": "Peelamedu, Coimbatore",
+        "preferred_date": "2026-11-23",
+        "preferred_time": "02:00 PM",
+        "status": "PENDING_CONFIRMATION"
+    },
+    {
+        "request_id": "PDR-A5AE4338",
+        "request_type": "PICKUP",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "pickup_address": "Gandhipuram, Coimbatore",
+        "drop_address": null,
+        "preferred_date": "2026-11-25",
+        "preferred_time": "10:00 AM",
+        "status": "CANCELLED"
+    },
+    {
+        "request_id": "PDR-5709E742",
+        "request_type": "DROP",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "pickup_address": null,
+        "drop_address": "Peelamedu, Coimbatore",
+        "preferred_date": "2026-11-26",
+        "preferred_time": "02:00 PM",
+        "status": "CANCELLED"
+    }
+]

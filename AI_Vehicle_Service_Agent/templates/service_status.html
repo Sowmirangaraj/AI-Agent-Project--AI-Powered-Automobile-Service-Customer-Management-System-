@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Service Status | AutoCare AI{% endblock %}
+{% block heading %}Vehicle Service Status{% endblock %}
+{% block content %}
+<div class="card">
+    <h2>Search Vehicle</h2>
+    <form method="POST" action="{{ url_for('service_status') }}">
+        <label>Vehicle Registration Number</label>
+        <input type="text" name="registration_no" placeholder="Example: TN38AB1234" required>
+        <button type="submit">Check Status</button>
+    </form>
+</div>
+{% if vehicle %}
+<div class="card">
+    <h2>Vehicle Information</h2>
+    <p><strong>Customer:</strong> {{ vehicle.customer_name }}</p>
+    <p><strong>Registration:</strong> {{ vehicle.registration_no }}</p>
+    <p><strong>Vehicle Model:</strong> {{ vehicle.model }}</p>
+    <p><strong>Current Status:</strong> {{ vehicle.status }}</p>
+</div>
+<div class="card">
+    <h2>Service Updates</h2>
+    <div class="table-wrap"><table>
+        <thead><tr>
+            {% if history %}{% for key in history[0].keys() %}<th>{{ key.replace('_', ' ')|title }}</th>{% endfor %}
+            {% else %}<th>Service Update</th>{% endif %}
+        </tr></thead>
+        <tbody>
+            {% for update in history %}
+                <tr>{% for key in update.keys() %}<td>{{ update[key] }}</td>{% endfor %}</tr>
+            {% else %}<tr><td>No service updates available.</td></tr>{% endfor %}
+        </tbody>
+    </table></div>
+</div>
+{% endif %}
+{% endblock %}

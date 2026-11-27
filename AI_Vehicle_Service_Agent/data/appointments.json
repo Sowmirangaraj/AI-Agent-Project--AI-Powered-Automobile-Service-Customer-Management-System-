@@ -1,0 +1,41 @@
+[
+    {
+        "booking_id": "APT-051AD0FB",
+        "customer_name": "Rahul",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "service_type": "General Service",
+        "appointment_date": "2026-11-20",
+        "appointment_time": "10:00 AM",
+        "status": "PENDING_CONFIRMATION"
+    },
+    {
+        "booking_id": "APT-628924ED",
+        "customer_name": "Rahul",
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "service_type": "General Service",
+        "appointment_date": "2026-11-20",
+        "appointment_time": "10:00 AM",
+        "status": "PENDING_CONFIRMATION"
+    },
+    {
+        "booking_id": "APT-CD053390",
+        "customer_name": null,
+        "registration_no": "TN38AB1234",
+        "vehicle_model": "Swift",
+        "service_type": "General Service",
+        "appointment_date": "2026-11-25",
+        "appointment_time": "11 AM",
+        "status": "CANCELLED"
+    },
+    {
+        "booking_id": "APT-ECECFCB3",
+        "registration_no": "TN38CD5678",
+        "vehicle_model": "Maruti Baleno",
+        "service_type": "oil service",
+        "appointment_date": "tomorrow by 9.00am 19.11.2026",
+        "appointment_time": "10.00am",
+        "status": "PENDING_CONFIRMATION"
+    }
+]

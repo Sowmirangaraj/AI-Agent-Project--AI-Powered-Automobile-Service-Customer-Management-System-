@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Pickup and Drop | AutoCare AI{% endblock %}
+{% block heading %}Vehicle Pickup and Drop Management{% endblock %}
+{% block content %}
+<div class="card">
+    <h2>Create Pickup Request</h2>
+    <form method="POST" action="{{ url_for('pickup') }}">
+        <label>Select Appointment</label>
+        <select name="appointment_id" required>
+            <option value="">Select Appointment</option>
+            {% for appointment in appointments %}
+                <option value="{{ appointment.id }}">{{ appointment.name }} - {{ appointment.registration_no }} - {{ appointment.service_date }} {{ appointment.service_time }}</option>
+            {% endfor %}
+        </select>
+        <label>Pickup Address</label><textarea name="pickup_address" placeholder="Enter pickup address..." required></textarea>
+        <label>Preferred Pickup Time</label><input type="time" name="preferred_time" required>
+        <button type="submit">Submit Pickup Request</button>
+    </form>
+</div>
+<div class="card">
+    <h2>Pickup and Drop Requests</h2>
+    <div class="table-wrap"><table>
+        <thead><tr><th>Request ID</th><th>Customer</th><th>Registration</th><th>Pickup Address</th><th>Preferred Time</th><th>Status</th></tr></thead>
+        <tbody>
+        {% for item in requests %}
+            <tr><td>{{ item.id }}</td><td>{{ item.customer_name }}</td><td>{{ item.registration_no }}</td><td>{{ item.pickup_address }}</td><td>{{ item.preferred_time }}</td><td>{{ item.status }}</td></tr>
+        {% else %}<tr><td colspan="6">No pickup requests available.</td></tr>{% endfor %}
+        </tbody>
+    </table></div>
+</div>
+{% endblock %}

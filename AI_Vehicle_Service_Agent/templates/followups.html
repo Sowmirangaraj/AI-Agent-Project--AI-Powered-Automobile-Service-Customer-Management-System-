@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Follow-ups | AutoCare AI{% endblock %}
+{% block heading %}Customer Follow-up Management{% endblock %}
+{% block content %}
+<div class="card">
+    <h2>All Customer Follow-ups</h2>
+    <div class="table-wrap"><table>
+        <thead><tr><th>ID</th><th>Customer</th><th>Phone</th><th>Due Date</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody>
+        {% for followup in followups %}
+            <tr>
+                <td>{{ followup.id }}</td><td>{{ followup.customer_name }}</td><td>{{ followup.phone }}</td><td>{{ followup.due_date }}</td><td>{{ followup.status }}</td>
+                <td>
+                {% if followup.status == "Pending" %}
+                    <form method="POST" action="{{ url_for('complete_followup', followup_id=followup.id) }}"><button type="submit">Mark Completed</button></form>
+                {% else %}<span class="muted">Completed</span>{% endif %}
+                </td>
+            </tr>
+        {% else %}<tr><td colspan="6">No follow-ups available.</td></tr>{% endfor %}
+        </tbody>
+    </table></div>
+</div>
+{% endblock %}

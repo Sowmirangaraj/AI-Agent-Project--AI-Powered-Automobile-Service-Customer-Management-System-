@@ -1,0 +1,119 @@
+
+{% extends "base.html" %}
+
+{% block title %}Book Appointment | AutoCare AI{% endblock %}
+
+{% block heading %}Book Service Appointment{% endblock %}
+
+{% block content %}
+
+<div class="card">
+
+    <h2>Appointment Details</h2>
+
+    <form method="POST" action="{{ url_for('book') }}">
+
+        <!-- Customer -->
+        <div class="form-group">
+            <label for="customer_id">Customer</label>
+
+            <select name="customer_id" id="customer_id" required>
+                <option value="">Select Customer</option>
+
+                {% for customer in customers %}
+                <option value="{{ customer.id }}">
+                    {{ customer.name }}
+                </option>
+                {% endfor %}
+
+            </select>
+        </div>
+
+        <!-- Vehicle -->
+        <div class="form-group">
+            <label for="vehicle_id">Vehicle</label>
+
+            <select name="vehicle_id" id="vehicle_id" required>
+                <option value="">Select Vehicle</option>
+
+                {% for vehicle in vehicles %}
+                <option
+                    value="{{ vehicle.id }}"
+                    data-customer="{{ vehicle.customer_id }}"
+                >
+                    {{ vehicle.registration_no }} -
+                    {{ vehicle.model }}
+                    ({{ vehicle.customer_name }})
+                </option>
+                {% endfor %}
+
+            </select>
+        </div>
+
+        <!-- Service Date -->
+        <div class="form-group">
+            <label for="service_date">Service Date</label>
+
+            <input
+                type="date"
+                name="service_date"
+                id="service_date"
+                min="{{ today }}"
+                required
+            >
+        </div>
+
+        <!-- Service Time -->
+        <div class="form-group">
+            <label for="service_time">Service Time</label>
+
+            <select name="service_time" id="service_time" required>
+                <option value="">Select Service Time</option>
+
+                {% for slot in available_slots %}
+                <option value="{{ slot }}">{{ slot }}</option>
+                {% endfor %}
+
+            </select>
+        </div>
+
+        <!-- Service Type -->
+        <div class="form-group">
+            <label for="service_type">Service Type</label>
+
+            <select name="service_type" id="service_type" required>
+                <option value="General Service">General Service</option>
+                <option value="Oil Change">Oil Change</option>
+                <option value="Engine Service">Engine Service</option>
+                <option value="Brake Service">Brake Service</option>
+                <option value="AC Service">AC Service</option>
+                <option value="Repair">Repair</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <!-- Notes -->
+        <div class="form-group">
+            <label for="notes">Additional Notes</label>
+
+            <textarea
+                name="notes"
+                id="notes"
+                rows="4"
+                placeholder="Enter additional information"
+            ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Create Appointment
+        </button>
+
+        <a href="{{ url_for('appointments') }}" class="btn">
+            View Appointments
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}
